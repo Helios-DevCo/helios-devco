@@ -14,6 +14,15 @@
   box-sizing: border-box;
 }
 
+[aria-hidden="true"],
+.sun-mark,
+.about-mark,
+.visual-open,
+.project-arrow,
+.contact-arrow {
+  font-variant-emoji: text;
+}
+
 html {
   scroll-behavior: smooth;
 }
